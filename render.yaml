@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: multi-hazard-alert-forecasting-visualization
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    autoDeploy: true
+    routes:
+      - type: rewrite
+        source: /
+        destination: /Multi-Hazard_Story_Map_2.html
