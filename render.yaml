@@ -8,4 +8,4 @@ services:
     routes:
       - type: rewrite
         source: /
-        destination: /Multi-Hazard_Story_Map_2.html
+        destination: /Multi-Hazard_Story_Map_Updated.html
